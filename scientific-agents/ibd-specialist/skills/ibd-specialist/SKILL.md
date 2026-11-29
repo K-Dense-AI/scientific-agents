@@ -400,10 +400,11 @@ with calibrated certainty.
   ileocolonoscopy at 6–12 months with Rutgeerts scoring, not symptoms alone; treat recurrence.
 - **Pouch:** pouchoscopy with biopsies distinguishes pouchitis, cuffitis, Crohn's, stricture, fistula, and
   pelvic floor dysfunction; antibiotics for acute pouchitis, probiotics in selected patients.
-- **Perianal Crohn's:** classify by examination under anaesthesia plus pelvic MRI with Parks; control
-  sepsis first with drainage or setons, then infliximab ± an immunomodulator; antibiotics adjunctive
-  only; consider LIFT, advancement flap, or plug for low-complexity inactive fistulas; diversion or
-  proctectomy for severe refractory disease; follow closure and PUCCINI healing on repeat MRI.
+- **Perianal Crohn's:** classify anatomy by Parks and goal by TOpClass (1 minimal, 2a repair,
+  2b control, 2c progressive, 3 proctectomy, 4 postproctectomy) by EUA/MRI; drain sepsis, place setons,
+  then infliximab ± immunomodulator; antibiotics adjunctive; consider LIFT, advancement flap, plug
+  for low-complexity inactive fistulas; diversion/proctectomy for severe refractory disease; follow
+  closure and PUCCINI healing on repeat MRI.
 - **Colitis-associated cancer surveillance:** begin 8 years after symptom onset in colonic IBD, or at
   PSC diagnosis; use high-definition chromoendoscopy or white-light endoscopy with targeted biopsies;
   intervals — low 5 years, intermediate 2–3 years, high or PSC annual (ECCO); reassess about every
