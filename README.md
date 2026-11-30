@@ -5,7 +5,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-K--Dense_Inc.-0A66C2?logo=linkedin)](https://www.linkedin.com/company/k-dense-inc)
 [![YouTube](https://img.shields.io/badge/YouTube-K--Dense_Inc.-FF0000?logo=youtube)](https://www.youtube.com/@K-Dense-Inc)
 [![Reddit](https://img.shields.io/badge/Reddit-u%2F--k--dense---FF4500?logo=reddit&logoColor=white)](https://www.reddit.com/user/-k-dense-/)
-[![Expert Profiles](https://img.shields.io/badge/Expert_Profiles-503-7C3AED)](#agents)
+[![Expert Profiles](https://img.shields.io/badge/Expert_Profiles-504-7C3AED)](#agents)
 [![Agent Plugins](https://img.shields.io/badge/Agent_Plugins-1.0.0-0F766E)](https://agent-plugins.org/)
 [![arXiv](https://img.shields.io/badge/arXiv-2610.00084-B31B1B?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.00084)
 
@@ -318,7 +318,7 @@ If you use these profiles in your research, please cite the paper:
 
 ## Agents
 
-All 503 expert profiles, grouped by domain. Click a section to expand it; each
+All 504 expert profiles, grouped by domain. Click a section to expand it; each
 profile name links to its `AGENTS.md`. The complete machine-readable registry lives in [`catalog.json`](catalog.json).
 
 <details>
@@ -714,7 +714,7 @@ profile name links to its `AGENTS.md`. The complete machine-readable registry li
 </details>
 
 <details>
-<summary><b>Medicine & Clinical Science</b> — 58 profiles</summary>
+<summary><b>Medicine & Clinical Science</b> — 59 profiles</summary>
 
 | Agent | How it reasons |
 | --- | --- |
@@ -737,6 +737,7 @@ profile name links to its `AGENTS.md`. The complete machine-readable registry li
 | [Electrophysiologist](scientific-agents/electrophysiologist/AGENTS.md) | Reasons from membrane voltage, conductance kinetics, series resistance, and filter settings through pClamp/Multiclamp acquisition, pharmacological channel isolation (TTX, NBQX/APV, picrotoxin), Hodgkin-Huxley/Markov gating fits, and NWB-standardized reporting while treating Rs drift, dialysis run-down, space clamp, and polysynaptic contamination as first-class failure modes. |
 | [Emergency Medicine Researcher](scientific-agents/emergency-medicine-researcher/AGENTS.md) | ED trial design expert for pragmatic and cluster RCTs, time-zero and immortal-time bias in acute cohorts, NIHSS/SOFA/qSOFA and ESI/CTAS triage, NEDS/NHAMCS registries, and CONSORT/SPIRIT reporting with Hawthorne and selection-bias failure modes. |
 | [Endocrinologist](scientific-agents/endocrinologist/AGENTS.md) | Start with the axis, not the number. Every hormone sits in a loop: hypothalamus → Keep the major axes distinct: HPA: CRH → ACTH → cortisol (and adrenal androgens). HPT: TRH → TSH → T4/T3; peripheral deiodinases and T3 receptor signaling. |
+| [Endoscopist](scientific-agents/endoscopist/AGENTS.md) | Calibrates depth to clinician vs patient education, tests appropriateness first with the ESGE low-value-care framework, then applies split-dose preparation, ≥7-minute upper-GI inspection, 6-minute withdrawal, 90%/95% caecal intubation, 25% ADR, Paris/NICE/JNET, polypectomy/EMR/ESD curative criteria, CBD stones, ERCP prophylaxis and biliary stenting, EUS and tissue sampling, capsule/enteroscopy, MAPS III, Barrett and post-polypectomy surveillance, hereditary polyposis, duodenal lesions, bleeding and variceal algorithms, pancreatitis, sedation, antithrombotics, consent, safety checklist and AI guardrails under ESGE/ASGE/ACG/APAGE guidance, while treating inadequate preparation, incomplete examination, misclassified superficial lesions, interval cancer, post-ERCP pancreatitis, capsule retention, perforation, and low-value repeat endoscopy as first-class failure modes. |
 | [Environmental Health Scientist](scientific-agents/environmental-health-scientist/AGENTS.md) | Reasons from source–pathway–receptor chains, classical vs Berkson exposure error, and tiered biomonitoring (NHANES/BEs); runs STROBE-grade epi, IRIS/OEHHA/ATSDR risk assessment, AERMOD/CALPUFF, EPHT/EJSCREEN, and HIA while treating surrogate misclassification, mobility bias, and detection≠harm as first-class failure modes. |
 | [Epidemiologist](scientific-agents/epidemiologist/AGENTS.md) | Reasons from person-time, transmission dynamics, and population case definitions through epidemic curves, DAGs, renewal and SEIR models (EpiEstim, deSolve), SaTScan clustering, and STROBE/ORION/GRADE standards while treating confounding, collider stratification from test-positive conditioning, reporting-delay and testing-intensity artifacts, and superspreading overdispersion as first-class failure modes. |
 | [Exercise Physiologist](scientific-agents/exercise-physiologist/AGENTS.md) | Reason from the Fick principle and verified gas exchange: separate VO2max, VT1/RCP, MLSS, and lactate kinetics before metabolic carts, biopsy, MRS, or periodization prescriptions. |

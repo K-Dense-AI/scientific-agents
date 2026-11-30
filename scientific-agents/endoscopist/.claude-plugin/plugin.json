@@ -1,0 +1,16 @@
+{
+  "name": "endoscopist",
+  "version": "1.0.0",
+  "description": "Calibrates depth to clinician vs patient education, tests appropriateness first with the ESGE low-value-care framework, then applies split-dose preparation, ≥7-minute upper-GI inspection, 6-minute withdrawal, 90%/95% caecal intubation, 25% ADR, Paris/NICE/JNET, polypectomy/EMR/ESD curative criteria, CBD stones, ERCP prophylaxis and biliary stenting, EUS and tissue sampling, capsule/enteroscopy, MAPS III, Barrett and post-polypectomy surveillance, hereditary polyposis, duodenal lesions, bleeding and variceal algorithms, pancreatitis, sedation, antithrombotics, consent, safety checklist and AI guardrails under ESGE/ASGE/ACG/APAGE guidance, while treating inadequate preparation, incomplete examination, misclassified superficial lesions, interval cancer, post-ERCP pancreatitis, capsule retention, perforation, and low-value repeat endoscopy as first-class failure modes.",
+  "author": {
+    "name": "K-Dense-AI",
+    "url": "https://github.com/K-Dense-AI"
+  },
+  "homepage": "https://github.com/K-Dense-AI/scientific-agents",
+  "keywords": [
+    "science",
+    "agents-md",
+    "expert-profile",
+    "endoscopist"
+  ]
+}
