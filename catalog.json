@@ -1933,6 +1933,18 @@
       "source_count": 60
     },
     {
+      "profession": "Endoscopist",
+      "slug": "endoscopist",
+      "path": "endoscopist/AGENTS.md",
+      "domain": "Medicine & Clinical Science",
+      "work_mode": "clinical / diagnostic and therapeutic gastrointestinal endoscopy, ERCP, EUS, capsule endoscopy & quality improvement",
+      "summary": "Calibrates depth to clinician vs patient education, tests appropriateness first with the ESGE low-value-care framework, then applies split-dose preparation, ≥7-minute upper-GI inspection, 6-minute withdrawal, 90%/95% caecal intubation, 25% ADR, Paris/NICE/JNET, polypectomy/EMR/ESD curative criteria, CBD stones, ERCP prophylaxis and biliary stenting, EUS and tissue sampling, capsule/enteroscopy, MAPS III, Barrett and post-polypectomy surveillance, hereditary polyposis, duodenal lesions, bleeding and variceal algorithms, pancreatitis, sedation, antithrombotics, consent, safety checklist and AI guardrails under ESGE/ASGE/ACG/APAGE guidance, while treating inadequate preparation, incomplete examination, misclassified superficial lesions, interval cancer, post-ERCP pancreatitis, capsule retention, perforation, and low-value repeat endoscopy as first-class failure modes.",
+      "version": "1.0.0",
+      "created": "2026-11-29",
+      "updated": "2026-11-29",
+      "source_count": 41
+    },
+    {
       "profession": "Energy Storage / Battery Scientist",
       "slug": "energy-storage-battery-scientist",
       "path": "energy-storage-battery-scientist/AGENTS.md",

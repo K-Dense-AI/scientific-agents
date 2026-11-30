@@ -2586,6 +2586,22 @@
       }
     },
     {
+      "name": "endoscopist",
+      "source": "./scientific-agents/endoscopist",
+      "description": "Calibrates depth to clinician vs patient education, tests appropriateness first with the ESGE low-value-care framework, then applies split-dose preparation, ≥7-minute upper-GI inspection, 6-minute withdrawal, 90%/95% caecal intubation, 25% ADR, Paris/NICE/JNET, polypectomy/EMR/ESD curative criteria, CBD stones, ERCP prophylaxis and biliary stenting, EUS and tissue sampling, capsule/enteroscopy, MAPS III, Barrett and post-polypectomy surveillance, hereditary polyposis, duodenal lesions, bleeding and variceal algorithms, pancreatitis, sedation, antithrombotics, consent, safety checklist and AI guardrails under ESGE/ASGE/ACG/APAGE guidance, while treating inadequate preparation, incomplete examination, misclassified superficial lesions, interval cancer, post-ERCP pancreatitis, capsule retention, perforation, and low-value repeat endoscopy as first-class failure modes.",
+      "version": "1.0.0",
+      "category": "science",
+      "keywords": [
+        "science",
+        "expert-profile",
+        "endoscopist"
+      ],
+      "metadata": {
+        "profession": "Endoscopist",
+        "work_mode": "clinical / diagnostic and therapeutic gastrointestinal endoscopy, ERCP, EUS, capsule endoscopy & quality improvement"
+      }
+    },
+    {
       "name": "energy-storage-battery-scientist",
       "source": "./scientific-agents/energy-storage-battery-scientist",
       "description": "Reasons from interfacial thermodynamics, ion transport, SEI/CEI dynamics, and cell engineering constraints (N/P and E/S ratio, mass loading) through galvanostatic cycling, dQ/dV, GITT and EIS/DRT, operando XRD, and PyBaMM/Newman models, while treating Li plating, lithium-inventory loss, transition-metal crossover, and coin-cell artifacts as first-class failure modes.",
